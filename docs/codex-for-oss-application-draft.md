@@ -1,5 +1,7 @@
 # Codex for Open Source application draft
 
+Repository URL: https://github.com/2ndNuts/local-agent-watchdog
+
 ## Repository reason, under 500 characters
 
 This project is an early-stage operations toolkit for running local-first AI agents reliably on personal machines. It provides a Telegram-controlled watchdog, non-interactive repair commands, timeout-safe subprocess handling, restart runner patterns, and session recovery notes. It turns real-world local agent failure modes into reusable OSS guardrails for individual developers and small teams.
